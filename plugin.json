@@ -1,0 +1,17 @@
+{
+  "name": "mfg-5s-kaizen-lean-shopfloor",
+  "displayName": "Triển khai 5S, Kaizen và loại bỏ 7 lãng phí Lean tại xưởng sản xuất",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-5s-kaizen-lean-shopfloor",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Triển khai 5S, Kaizen và loại bỏ 7 lãng phí Lean tại xưởng sản xuất - chương trình 5S thực chất (Sàng lọc - Sắp xếp - Sạch sẽ - Săn sóc - Sẵn sàng) | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-5s-kaizen-lean-shopfloor cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-5s-kaizen-lean-shopfloor"
+  ]
+}
